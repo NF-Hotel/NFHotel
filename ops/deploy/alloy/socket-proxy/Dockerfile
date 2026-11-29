@@ -6,7 +6,7 @@
 # proposes a new build of the tag as a change of the FROM line (the docker entry of
 # .github/dependabot.yml); a new tag must keep the path of the template and the entrypoint that fills
 # it in, which test-alloy-start.sh shows in CI before the update merges.
-FROM tecnativa/docker-socket-proxy:v0.5.0@sha256:1f5038b54f06c3e18422902cf00ba21803d1c97805aae032e5e6673d532d3459
+FROM tecnativa/docker-socket-proxy:3.4@sha256:027f9fa5ee70be5836eeaa10ce889d7a83f34a8db16a7f412818b92997e0beab
 
 # HAProxy is the build of the upstream haproxy image in /usr/local/sbin, not an Alpine package, so
 # the upgrade leaves it as it is. The build fails if the upgrade ever replaces it.
