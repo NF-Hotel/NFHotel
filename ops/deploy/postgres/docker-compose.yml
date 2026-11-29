@@ -10,7 +10,7 @@ name: nfhotel-postgres
 
 services:
   postgres:
-    image: postgres:16-alpine@sha256:f377d590e5474681d4d7838635031a2b50647923b7abfa803ce9b5ff35d5c663
+    image: postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
     restart: unless-stopped
     env_file: ${POSTGRES_ENV_FILE:-secrets/settings.env}
     # The password is a file (MIL-035, ADR-0024), written by scripts/write-secret-files.sh. The
