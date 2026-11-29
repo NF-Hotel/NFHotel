@@ -4,9 +4,9 @@
     "net10.0": {
       "coverlet.collector": {
         "type": "Direct",
-        "requested": "[10.1.0, )",
-        "resolved": "10.1.0",
-        "contentHash": "SlYCIHnBYxINSUpR75SiM5JEmnx11pqT+Ac/C/fUqTTA0dLPl9eYzmFXKKuxmQhL3ZdTQl4PBD3YdAxAauaKLQ=="
+        "requested": "[10.1.1, )",
+        "resolved": "10.1.1",
+        "contentHash": "iRWGpNzKG6/pA0VzAt+WDzFAPMHvs/E4ZxeSYiEaAa7MzFhAcWcIWd7RDNLhCBenpSNdJCwm42UcQP4nGUbwJQ=="
       },
       "Microsoft.NET.Test.Sdk": {
         "type": "Direct",
@@ -194,7 +194,7 @@
       "nfhotel.application": {
         "type": "Project",
         "dependencies": {
-          "NFHotel.Domain": "[0.1.0, )"
+          "NFHotel.Domain": "[0.3.0, )"
         }
       },
       "nfhotel.domain": {
@@ -203,7 +203,7 @@
       "nfhotel.testsupport": {
         "type": "Project",
         "dependencies": {
-          "NFHotel.Application": "[0.1.0, )",
+          "NFHotel.Application": "[0.3.0, )",
           "NSubstitute": "[6.2.0, )"
         }
       }
