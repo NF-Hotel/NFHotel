@@ -12,7 +12,7 @@ name: nfhotel-pve
 
 services:
   proxmox:
-    image: dockurr/proxmox:9.2.29@sha256:d83335a0f308042b82ef38593540b9158de7b7e24fb715f7a66e6b36e7573c64
+    image: dockurr/proxmox:9.3.1@sha256:cc20ad9c45a67eafe41da43cad5e9f2f91269b85cd28abba9697e408a80ed61e
     privileged: true
     environment:
       - PVE_PASSWORD=${PVE_PASSWORD:?set PVE_PASSWORD in pve.env}
