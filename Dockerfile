@@ -1,6 +1,6 @@
 # Builds the application with the same SDK version as in global.json.
 # Base images pinned by digest (MIL-022 task 4); Dependabot proposes the next ones.
-FROM mcr.microsoft.com/dotnet/sdk:10.0.404@sha256:8c6edfb26c85153f236d26efebd9ad349aec403583f343f201ee67838b23658d AS build
+FROM mcr.microsoft.com/dotnet/sdk:10.0.405@sha256:aff8e56307cc2389d1b07d60a2d9512402361d445be6e24630e1edf89ae50bcd AS build
 
 # Working folder of the build image.
 WORKDIR /source
