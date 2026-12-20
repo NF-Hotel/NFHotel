@@ -24,14 +24,14 @@
       MIL-088, ADR-0053 decision 1: the SMTP client of the adapter SmtpMailSender. MailKit 5 brings MimeKit.Core
       and not the cryptographic library BouncyCastle that MailKit 4 brings.
     -->
-    <PackageReference Include="MailKit" Version="5.0.0" />
+    <PackageReference Include="MailKit" Version="5.1.0" />
 
     <!--
       Explicit and pinned: EFCore.NamingConventions 9.0.0 pulls Relational 9.0.1, while
       the Npgsql provider pulls 9.0.4. Without this line the projects that reference
       Infrastructure inherit the lowest version and build with MSB3277 warnings.
     -->
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.15" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.16" />
 
     <!--
       compile-assets is switched on on purpose: HotelDbContextFactory implements
@@ -40,16 +40,16 @@
       DbContextOptions (IStringEncryptor, B-09). PrivateAssets=all sikrer stadig at
       the package does not flow on to Web or to the test projects.
     -->
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.15">
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.16">
       <IncludeAssets>compile; runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
 
-    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="10.0.15" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="10.0.16" />
 
-    <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" Version="8.23.0" />
+    <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" Version="8.25.0" />
 
-    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.3" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.4" />
   </ItemGroup>
 
 </Project>
